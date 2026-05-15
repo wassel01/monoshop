@@ -1,0 +1,159 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#1f2937;
+}
+
+/* NAVBAR */
+.navbar{
+    background:white !important;
+    padding:15px 0;
+    box-shadow:0 2px 15px rgba(0,0,0,0.05);
+}
+
+.navbar-brand{
+    font-size:1.7rem;
+    font-weight:700;
+    color:#111827 !important;
+}
+
+.nav-link{
+    color:#374151 !important;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#2563eb !important;
+}
+
+/* HERO */
+.hero{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    padding:90px 20px;
+    border-radius:25px;
+    color:white;
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.hero h1{
+    font-size:3rem;
+    font-weight:700;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.1rem;
+}
+
+/* CARD */
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.4s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    background:white;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    height:250px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:20px;
+}
+
+.card-title{
+    font-weight:600;
+}
+
+.price{
+    color:#16a34a;
+    font-size:1.4rem;
+    font-weight:bold;
+}
+
+/* BUTTONS */
+.btn{
+    border-radius:30px;
+    padding:10px 18px;
+    font-weight:500;
+}
+
+.btn-primary{
+    background:#2563eb;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#1d4ed8;
+}
+
+.btn-success{
+    background:#16a34a;
+    border:none;
+}
+
+.btn-success:hover{
+    background:#15803d;
+}
+
+/* FOOTER */
+footer{
+    margin-top:80px;
+    background:#111827;
+    color:white;
+    padding:30px;
+    text-align:center;
+}
+body{
+    background:#f5f7fb;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* HERO */
+.hero-section{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+}
+
+/* PRODUCT CARD */
+.product-card{
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+}
+
+/* NAVBAR */
+.navbar-brand{
+    font-size:1.5rem;
+}
+
+.nav-link{
+    font-weight:500;
+}
+
+/* BUTTON */
+.btn{
+    border-radius:12px;
+}
